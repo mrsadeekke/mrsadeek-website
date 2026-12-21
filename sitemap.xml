@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://mrsadeek.netlify.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/services.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/pricing.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/tools.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/industries.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/industries/plumbers.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/industries/cleaners.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/industries/electricians.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/industries/movers.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/cost.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/compare/vs-birdeye.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/compare/vs-podium.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/compare/vs-nicejob.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/proof.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/trust.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/contact.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/guides.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/guides/get-more-google-reviews.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/guides/reply-to-negative-reviews.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/guides/google-profile-checklist.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://mrsadeek.netlify.app/refund-policy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>
